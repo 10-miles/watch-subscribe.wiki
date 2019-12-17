@@ -1,1 +1,4 @@
-Welcome to the watch-subscribe wiki!
+프로젝트 관련 세부사항 정리
+
+* 프로젝트 관리
+* 프로젝트 개발 참고 자료
