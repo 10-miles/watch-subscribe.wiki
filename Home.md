@@ -1,2 +1,5 @@
-* 프로젝트 관리
-* 프로젝트 개발 참고 자료
+## 사용기술
+* Spring Boot (v2.2.2)
+* React.js
+* Gmail API
+* Google Login
